@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(openspec instructions *)",
+      "PowerShell(cd \"D:\\\\MyProjects\\\\MinutesToAction\\\\backend\"; $env:ANTHROPIC_API_KEY=\"dummy\"; python -c \"import app.main; print\\('OK'\\)\" 2>&1)"
+    ]
+  }
+}
